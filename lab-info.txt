@@ -1,0 +1,8 @@
+PROJECT: Container Security and Incident Response Lab
+PLATFORM: Ubuntu 24.04
+CONTAINERS: DVWA, Metasploitable2, OWASP Juice Shop
+NETWORK: 172.30.0.0/24
+IDS: Suricata
+MONITORING: Auditd, Rkhunter
+FIREWALL: iptables
+PACKET ANALYSIS: tcpdump, tshark

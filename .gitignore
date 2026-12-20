@@ -1,0 +1,15 @@
+*.key
+*.pem
+.env
+id_rsa
+id_ed25519
+__pycache__/
+.venv/
+sqlmap-venv/
+evidence/*.pcap
+evidence/suricata_eve.json
+evidence/audit_tmp_writes.txt
+evidence/docker_system_logs.txt
+evidence/rkhunter_report.txt
+evidence/metasploitable_before_containment.json
+evidence/SHA256SUMS.txt

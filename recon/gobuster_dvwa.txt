@@ -1,0 +1,9 @@
+/security.php        [36m (Status: 302)[0m [Size: 0][34m [--> login.php][0m
+/index.php           [36m (Status: 302)[0m [Size: 0][34m [--> login.php][0m
+/setup.php           [32m (Status: 200)[0m [Size: 12485]
+/login.php           [32m (Status: 200)[0m [Size: 9931]
+/instructions.php    [32m (Status: 200)[0m [Size: 22422]
+/config              [36m (Status: 301)[0m [Size: 8719][34m [--> http://172.30.0.10/config/][0m
+/vulnerabilities     [36m (Status: 301)[0m [Size: 8728][34m [--> http://172.30.0.10/vulnerabilities/][0m
+/robots.txt          [32m (Status: 200)[0m [Size: 26]
+/phpinfo.php         [36m (Status: 302)[0m [Size: 0][34m [--> login.php][0m

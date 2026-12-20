@@ -1,0 +1,2 @@
+     10 LAB SQL injection pattern - Juice Shop search
+     10 LAB repeated login activity - DVWA

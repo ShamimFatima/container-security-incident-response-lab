@@ -1,0 +1,13 @@
+login.php
+setup.php
+index.php
+instructions.php
+security.php
+config
+vulnerabilities
+phpinfo.php
+robots.txt
+admin
+rest
+api
+assets

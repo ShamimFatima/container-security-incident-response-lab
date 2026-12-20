@@ -1,0 +1,4 @@
+Chain DOCKER-USER (1 references)
+num  target     prot opt source               destination         
+1    DROP       6    --  0.0.0.0/0            172.30.0.20          tcp dpt:6200
+2    DROP       6    --  0.0.0.0/0            172.30.0.20          tcp dpt:21

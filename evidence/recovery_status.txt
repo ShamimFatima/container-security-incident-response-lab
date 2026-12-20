@@ -1,0 +1,4 @@
+NAMES            STATUS
+juiceshop        Up 20 seconds
+dvwa             Up 10 seconds
+metasploitable   Up 10 seconds
